@@ -4,3 +4,4 @@
 # Pendientes del proyecto (versión B)
 
 
+revisar documentacion de github
