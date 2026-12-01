@@ -1,1 +1,2 @@
-#nota de la version 1.1
+# Notas de la versión 1.1
+# Notas modificadas desde rama-conflicto
